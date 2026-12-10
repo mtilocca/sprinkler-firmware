@@ -1,0 +1,12 @@
+{
+  "board": "Sprinkler controller Rev C",
+  "soc": "ESP32-S3-WROOM-1-N8",
+  "flash_mb": 8,
+  "firmware": "0.1.0",
+  "zephyr": "4.5.0-rc1",
+  "built": "Dec 10 2026 19:17:26",
+  "uptime_s": 754,
+  "ssid": "sprinkler",
+  "ip": "192.168.1.1",
+  "valves": 4
+}

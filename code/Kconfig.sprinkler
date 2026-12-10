@@ -1,0 +1,30 @@
+# Application options (shared with the unit tests)
+
+config SPRINKLER_AP_SSID
+	string "Access point SSID"
+	default "sprinkler"
+
+config SPRINKLER_AP_PSK
+	string "Access point WPA2 password (empty = open network, otherwise 8..63 chars)"
+	default ""
+
+config SPRINKLER_AP_CHANNEL
+	int "Access point Wi-Fi channel"
+	default 6
+	range 1 13
+
+config SPRINKLER_AP_IPV4
+	string "Access point IPv4 address (also the web server address)"
+	default "192.168.1.1"
+
+config SPRINKLER_AP_NETMASK
+	string "Access point netmask"
+	default "255.255.255.0"
+
+config SPRINKLER_HTTP_PORT
+	int "Web server TCP port"
+	default 100
+
+config SPRINKLER_FW_VERSION
+	string "Firmware version string"
+	default "0.1.0"

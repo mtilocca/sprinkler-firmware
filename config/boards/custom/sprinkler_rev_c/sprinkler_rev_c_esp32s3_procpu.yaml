@@ -1,0 +1,15 @@
+identifier: sprinkler_rev_c/esp32s3/procpu
+name: Sprinkler controller Rev C (ESP32-S3-WROOM-1-N8)
+type: mcu
+arch: xtensa
+toolchain:
+  - zephyr
+ram: 320
+flash: 8192
+supported:
+  - gpio
+  - uart
+  - spi
+  - watchdog
+  - netif:wifi
+vendor: others

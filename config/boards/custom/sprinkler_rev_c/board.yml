@@ -1,0 +1,6 @@
+board:
+  name: sprinkler_rev_c
+  full_name: Sprinkler controller Rev C
+  vendor: others
+  socs:
+  - name: esp32s3

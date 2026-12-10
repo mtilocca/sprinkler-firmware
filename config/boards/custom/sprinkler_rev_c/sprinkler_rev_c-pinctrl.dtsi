@@ -1,0 +1,20 @@
+/*
+ * Pin map: see docs/ (03-pinmap.md in the hardware repo). Only the peripherals
+ * used so far are muxed here; the rest is added together with its component.
+ */
+#include <zephyr/dt-bindings/pinctrl/esp32s3-pinctrl.h>
+
+&pinctrl {
+	/* UART0 on the 4-pin debug header J2 */
+	uart0_default: uart0_default {
+		group1 {
+			pinmux = <UART0_TX_GPIO43>;
+			output-high;
+		};
+
+		group2 {
+			pinmux = <UART0_RX_GPIO44>;
+			bias-pull-up;
+		};
+	};
+};

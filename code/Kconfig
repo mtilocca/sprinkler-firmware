@@ -1,0 +1,5 @@
+mainmenu "Sprinkler controller"
+
+rsource "Kconfig.sprinkler"
+
+source "Kconfig.zephyr"

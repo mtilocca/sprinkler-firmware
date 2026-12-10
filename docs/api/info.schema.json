@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GET /api/info",
+  "description": "Board and firmware info. Built by code/src/webserver/BoardInfo.cpp, read by code/webui/src/api.ts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["board", "soc", "flash_mb", "firmware", "zephyr", "built", "uptime_s", "ssid", "ip", "valves"],
+  "properties": {
+    "board": { "type": "string" },
+    "soc": { "type": "string" },
+    "flash_mb": { "type": "integer" },
+    "firmware": { "type": "string" },
+    "zephyr": { "type": "string" },
+    "built": { "type": "string" },
+    "uptime_s": { "type": "integer", "minimum": 0 },
+    "ssid": { "type": "string" },
+    "ip": { "type": "string" },
+    "valves": { "type": "integer", "minimum": 0 }
+  }
+}

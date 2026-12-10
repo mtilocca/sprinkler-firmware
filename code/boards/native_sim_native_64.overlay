@@ -1,0 +1,32 @@
+/*
+ * Host build (tests): the same aliases as the real board, backed by the GPIO
+ * emulator so unit and integration tests can read the "pins".
+ * Pin 0 is already used by native_sim's own led0, so these use 1..4.
+ */
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+/ {
+	aliases {
+		led-ok = &sp_led_ok;
+		led-usr = &sp_led_usr;
+		led-com = &sp_led_com;
+		led-err = &sp_led_err;
+	};
+
+	sprinkler_leds {
+		compatible = "gpio-leds";
+
+		sp_led_ok: sp_led_ok {
+			gpios = <&gpio0 1 GPIO_ACTIVE_HIGH>;
+		};
+		sp_led_usr: sp_led_usr {
+			gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+		};
+		sp_led_com: sp_led_com {
+			gpios = <&gpio0 3 GPIO_ACTIVE_HIGH>;
+		};
+		sp_led_err: sp_led_err {
+			gpios = <&gpio0 4 GPIO_ACTIVE_HIGH>;
+		};
+	};
+};
